@@ -1,5 +1,9 @@
 # Inspiration, Explorer et Clone
 
+Dans **Ads**, choisissez **Par marque** pour parcourir les annonceurs, puis ouvrez une marque pour voir ses publicités. Les filtres s’appliquent dans les deux vues. Utilisez **Voir plus** pour afficher les résultats suivants en gardant ceux déjà affichés.
+
+Dans **Slideshows**, choisissez **Formats viraux** pour filtrer les exemples par catégorie, niche et format. Les fiches documentées relient les observations aux slides sources. Le bouton **Utiliser ce format** ouvre le parcours Carrousel dans Créer avec la structure en référence.
+
 CreatAds propose trois niveaux de découverte publicitaire.
 
 ## Rail Inspiration

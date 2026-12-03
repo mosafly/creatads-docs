@@ -1,5 +1,9 @@
 # Easy Mode
 
+## Carousel templates in Create
+
+Open **Templates** in Create to flip through an example. **Use** shows a cover and a second slide styled for your brand, in the same thread with Director. Refine the opening and confirm generation when you’re happy with the displayed cost.
+
 Easy Mode (`/generate`) creates one to three creatives without configuring a complete batch.
 
 ## Inputs
