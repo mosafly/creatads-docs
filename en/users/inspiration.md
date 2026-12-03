@@ -1,5 +1,9 @@
 # Inspiration, Explorer and Clone
 
+In **Ads**, select **By brand** to browse advertisers, then open a brand to see its ads. Filters apply in both views. Use **See more** to reveal the next results while keeping the cards already displayed.
+
+In **Slideshows**, select **Viral formats** to filter examples by category, niche, and format. Documented examples link observations to the source slides. **Use this format** opens a carousel in Create with the source structure as a reference.
+
 ## Inspiration rail
 
 The rail appears at the top of Easy and Pro modes. Starter sees up to 9 inspirations; eligible plans see up to 24 by default. It also contains My creatives, Favorites and Winners. Favorites and Winners are still coming soon.

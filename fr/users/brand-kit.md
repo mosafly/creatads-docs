@@ -1,5 +1,11 @@
 # Brand Kit
 
+## Mémoire de l’espace
+
+Dans **Kit de marque → Mémoire**, enregistrez les préférences à retrouver sur vos prochains projets. **Toute l’équipe** s’affiche en premier. Choisissez l’avatar d’un bot pour afficher ses souvenirs et ceux de l’équipe, puis ouvrez son profil depuis cette vue.
+
+Director et les CreaBots utilisent les souvenirs de l’espace actif. Vous pouvez modifier ou retirer un souvenir depuis le Kit de marque.
+
 ## Fiches produit pour l’agent
 
 La section « Fiches produit pour l’agent » du Brand Kit permet de créer et modifier des fiches versionnées : faits, allégations sourcées, interdictions, détails à préserver et rôles des photos de la bibliothèque. Enregistrez un brouillon tant que les faits ne sont pas vérifiés ; cochez la validation après vérification. Le MCP peut réutiliser l’identifiant de la fiche dans une preview et conserve la version validée utilisée. Un conflit de version exige de recharger la fiche.

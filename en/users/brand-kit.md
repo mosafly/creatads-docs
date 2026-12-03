@@ -1,5 +1,11 @@
 # Brand Kit
 
+## Workspace memory
+
+In **Brand Kit → Memory**, save the preferences you want to use on future projects. **Entire team** opens first. Choose a bot’s avatar to see its memories alongside the team’s and open its profile from there.
+
+Director and the CreaBots use memories from the active workspace. You can edit or remove a memory from Brand Kit.
+
 ## Product briefs for the agent
 
 The Brand Kit product-brief section manages versioned facts, sourced claims, forbidden claims, preservation constraints and roles for library photos. Save a draft until the facts are verified; confirm validation after checking. The MCP can reuse the brief id in a preview, which freezes the approved version. Reload a brief if a concurrent version conflict occurs.

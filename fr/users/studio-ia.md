@@ -1,5 +1,9 @@
 # Mode Facile
 
+## Modèles de carrousel dans Créer
+
+Ouvrez **Modèles** depuis Créer et feuilletez les slides d’un exemple. **Utiliser** ouvre un aperçu de la couverture et de la slide 2 avec votre marque, dans le même fil avec Director. Ajustez l’ouverture, puis confirmez la génération lorsque le coût affiché vous convient.
+
 Mode Facile (`/generate`) permet de générer rapidement une à trois créatives sans configurer un lot complet.
 
 ## Entrées
